@@ -230,14 +230,14 @@ export const startingXi: readonly SquadPlayer[] = [
     number: '10',
     slot: 'LCM',
     isCaptain: true,
-    href: 'https://osk-client-ecru.vercel.app',
+    href: 'https://nkoskotok.hr',
     shot: { picture: nkOskOtokPicture, screen: nkOskOtokScreen },
     stats: [
       { value: '2,300+', labelKey: 'matches' },
       { value: '7', labelKey: 'squads' },
       { value: '240+', labelKey: 'tests' },
     ],
-    stack: ['Next.js', 'Payload CMS', 'Supabase', 'COMET API', 'GSAP'],
+    stack: ['Next.js', 'Payload CMS', 'PostgreSQL', 'COMET API', 'GSAP'],
   },
   {
     slug: 'this-portfolio',
